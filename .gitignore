@@ -47,3 +47,7 @@ LINKEDIN_ARTICLE.md
 tmp/
 temp/
 
+# Meme images
+*.jpg
+
+.playwright-mcp
