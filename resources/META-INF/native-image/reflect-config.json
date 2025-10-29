@@ -1,0 +1,161 @@
+[
+  {
+    "name": "retail.mcp_server.core",
+    "methods": [
+      {"name": "<init>", "parameterTypes": []},
+      {"name": "-main", "parameterTypes": ["[Ljava.lang.String;"]}
+    ]
+  },
+  {
+    "name": "retail.mcp_server.core$_main",
+    "methods": [{"name": "<init>", "parameterTypes": []}]
+  },
+  {
+    "name": "retail.mcp_server.core$handle_initialize",
+    "methods": [{"name": "<init>", "parameterTypes": []}]
+  },
+  {
+    "name": "retail.mcp_server.core$handle_list_tools",
+    "methods": [{"name": "<init>", "parameterTypes": []}]
+  },
+  {
+    "name": "retail.mcp_server.core$handle_call_tool",
+    "methods": [{"name": "<init>", "parameterTypes": []}]
+  },
+  {
+    "name": "retail.mcp_server.core$handle_list_resources",
+    "methods": [{"name": "<init>", "parameterTypes": []}]
+  },
+  {
+    "name": "retail.mcp_server.core$handle_read_resource",
+    "methods": [{"name": "<init>", "parameterTypes": []}]
+  },
+  {
+    "name": "retail.mcp_server.core$handle_list_prompts",
+    "methods": [{"name": "<init>", "parameterTypes": []}]
+  },
+  {
+    "name": "retail.mcp_server.core$handle_get_prompt",
+    "methods": [{"name": "<init>", "parameterTypes": []}]
+  },
+  {
+    "name": "retail.mcp_server.core$handle_request",
+    "methods": [{"name": "<init>", "parameterTypes": []}]
+  },
+  {
+    "name": "retail.mcp_server.core$send_response",
+    "methods": [{"name": "<init>", "parameterTypes": []}]
+  },
+  {
+    "name": "retail.mcp_server.core$start_stdio_server",
+    "methods": [{"name": "<init>", "parameterTypes": []}]
+  },
+  {
+    "name": "retail.mcp_server.core$load_config",
+    "methods": [{"name": "<init>", "parameterTypes": []}]
+  },
+  {
+    "name": "retail.mcp_server.tools$all_tools",
+    "methods": [{"name": "<init>", "parameterTypes": []}]
+  },
+  {
+    "name": "retail.mcp_server.tools$tool_by_name",
+    "methods": [{"name": "<init>", "parameterTypes": []}]
+  },
+  {
+    "name": "retail.mcp_server.retail_client$list_collections",
+    "methods": [{"name": "<init>", "parameterTypes": []}]
+  },
+  {
+    "name": "retail.mcp_server.retail_client$handle_response",
+    "methods": [{"name": "<init>", "parameterTypes": []}]
+  },
+  {
+    "name": "retail.mcp_server.retail_client$make_api_request",
+    "methods": [{"name": "<init>", "parameterTypes": []}]
+  },
+  {
+    "name": "clojure.lang.RT",
+    "methods": [
+      {"name": "loadClassForName", "parameterTypes": ["java.lang.String"]},
+      {"name": "load", "parameterTypes": ["java.lang.String", "boolean"]}
+    ]
+  },
+  {
+    "name": "clojure.lang.Var",
+    "methods": [
+      {"name": "getRawRoot", "parameterTypes": []},
+      {"name": "alter", "parameterTypes": ["clojure.lang.IFn"]},
+      {"name": "bindRoot", "parameterTypes": ["java.lang.Object"]}
+    ]
+  },
+  {
+    "name": "clojure.lang.Namespace",
+    "methods": [
+      {"name": "find", "parameterTypes": ["clojure.lang.Symbol"]},
+      {"name": "findOrCreate", "parameterTypes": ["clojure.lang.Symbol"]}
+    ]
+  },
+  {
+    "name": "java.lang.Thread",
+    "methods": [
+      {"name": "setDaemon", "parameterTypes": ["boolean"]},
+      {"name": "start", "parameterTypes": []}
+    ]
+  },
+  {
+    "name": "java.lang.System",
+    "methods": [
+      {"name": "getProperty", "parameterTypes": ["java.lang.String"]},
+      {"name": "getenv", "parameterTypes": ["java.lang.String"]}
+    ]
+  },
+  {
+    "name": "java.io.BufferedReader",
+    "methods": [
+      {"name": "readLine", "parameterTypes": []}
+    ]
+  },
+  {
+    "name": "java.io.InputStreamReader", 
+    "methods": [
+      {"name": "<init>", "parameterTypes": ["java.io.InputStream"]}
+    ]
+  },
+  {
+    "name": "java.io.OutputStreamWriter",
+    "methods": [
+      {"name": "<init>", "parameterTypes": ["java.io.OutputStream"]},
+      {"name": "flush", "parameterTypes": []}
+    ]
+  },
+  {
+    "name": "java.net.InetSocketAddress",
+    "methods": [
+      {"name": "<init>", "parameterTypes": ["int"]},
+      {"name": "<init>", "parameterTypes": ["java.lang.String", "int"]}
+    ]
+  },
+  {
+    "name": "org.slf4j.ILoggerFactory",
+    "queryAllPublicMethods": true
+  },
+  {
+    "name": "org.slf4j.Logger",
+    "queryAllPublicMethods": true
+  },
+  {
+    "name": "ch.qos.logback.classic.LoggerContext",
+    "methods": [
+      {"name": "<init>", "parameterTypes": []}
+    ]
+  },
+  {
+    "name": "sun.security.util.SecurityConstants",
+    "fields": [
+      {"name": "FILE_DELETE_ACTION"},
+      {"name": "FILE_WRITE_ACTION"},
+      {"name": "FILE_READ_ACTION"}
+    ]
+  }
+]

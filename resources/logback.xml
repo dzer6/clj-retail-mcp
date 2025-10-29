@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <appender name="STDERR" class="ch.qos.logback.core.ConsoleAppender">
+        <target>System.err</target>
+        <encoder>
+            <pattern>%d{HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <!-- Root logger configuration -->
+    <root level="${LOG_LEVEL:-INFO}">
+        <appender-ref ref="STDERR" />
+    </root>
+    
+    <!-- Specific logger configurations -->
+    <logger name="retail" level="${LOG_LEVEL:-INFO}" additivity="false">
+        <appender-ref ref="STDERR" />
+    </logger>
+    
+    <!-- Enable DEBUG for MCP server and API client by default -->
+    <logger name="retail.mcp-server.core" level="${LOG_LEVEL:-DEBUG}" additivity="false">
+        <appender-ref ref="STDERR" />
+    </logger>
+    <logger name="retail.mcp-server.retail-client" level="${LOG_LEVEL:-DEBUG}" additivity="false">
+        <appender-ref ref="STDERR" />
+    </logger>
+    
+    <!-- Quiet down some verbose libraries -->
+    <logger name="hato" level="WARN" />
+    <logger name="org.eclipse.jetty" level="WARN" />
+    <logger name="io.netty" level="WARN" />
+</configuration>

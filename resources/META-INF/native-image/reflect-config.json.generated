@@ -1,0 +1,3245 @@
+[
+{
+  "name":"*out*"
+},
+{
+  "name":"[B"
+},
+{
+  "name":"[C"
+},
+{
+  "name":"[D"
+},
+{
+  "name":"[F"
+},
+{
+  "name":"[I"
+},
+{
+  "name":"[J"
+},
+{
+  "name":"[Lclojure.asm.Type;"
+},
+{
+  "name":"[Lcom.fasterxml.jackson.databind.deser.Deserializers;"
+},
+{
+  "name":"[Lcom.fasterxml.jackson.databind.deser.KeyDeserializers;"
+},
+{
+  "name":"[Lcom.fasterxml.jackson.databind.deser.ValueInstantiators;"
+},
+{
+  "name":"[Lcom.fasterxml.jackson.databind.ser.Serializers;"
+},
+{
+  "name":"[Ljava.lang.Object;"
+},
+{
+  "name":"[Ljava.lang.String;"
+},
+{
+  "name":"[Lsun.security.pkcs.SignerInfo;"
+},
+{
+  "name":"[S"
+},
+{
+  "name":"[Z"
+},
+{
+  "name":"aero.alpha.core$eval1226",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.alpha.core$eval1230",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.alpha.core$eval1253",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.alpha.core$expand",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.alpha.core$expand_case",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.alpha.core$expand_coll",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.alpha.core$expand_keys",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.alpha.core$expand_scalar",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.alpha.core$expand_scalar_repeatedly",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.alpha.core$expand_set_keys",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.alpha.core$kv_seq",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.alpha.core$qu",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.alpha.core$queue",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.alpha.core$reassemble",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.alpha.core$rewrap",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.alpha.core__init"
+},
+{
+  "name":"aero.core$adaptive_resolver",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$assoc_in_kv_seq",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$deferred",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$dissoc_in_kv_seq",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$eval1220",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$eval1224",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$eval1295",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$eval1309",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$eval1329",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$eval1334",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$eval1357",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$eval1363",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$eval1368",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$eval1372",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$eval1381",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$eval1385",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$eval1389",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$eval1393",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$eval1397",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$eval1401",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$eval1407",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$eval1411",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$eval1416",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$eval1449",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$eval1456",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$eval1463",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$eval1467",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$eval1474",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$eval1481",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$eval1544",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$eval1546",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$get_env",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$read_config",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$read_config_into_tagged_literal",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$read_pr_into_tagged_literal",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$realize_deferreds",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$ref_meta_to_tagged_literal",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$relative_resolver",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$resolve_tagged_literals",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$resource_resolver",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$rewrap",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core$root_resolver",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.core.Deferred",
+  "allPublicFields":true,
+  "queryAllPublicMethods":true,
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"aero.core__init"
+},
+{
+  "name":"aero.impl.macro$deftime",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.impl.macro$eval1311",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.impl.macro$eval1315",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.impl.macro$eval1320",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.impl.macro$eval1322",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.impl.macro$eval1325",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.impl.macro$eval1327",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.impl.macro$usetime",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.impl.macro__init"
+},
+{
+  "name":"aero.impl.walk$eval1297",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.impl.walk$eval1301",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.impl.walk$postwalk",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.impl.walk$walk",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"aero.impl.walk__init"
+},
+{
+  "name":"apple.security.AppleProvider",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"ch.qos.logback.classic.encoder.PatternLayoutEncoder",
+  "queryAllPublicMethods":true,
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"ch.qos.logback.classic.joran.SerializedModelConfigurator",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"ch.qos.logback.classic.pattern.DateConverter",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"ch.qos.logback.classic.pattern.LevelConverter",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"ch.qos.logback.classic.pattern.LineSeparatorConverter",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"ch.qos.logback.classic.pattern.LoggerConverter",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"ch.qos.logback.classic.pattern.MessageConverter",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"ch.qos.logback.classic.pattern.ThreadConverter",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"ch.qos.logback.classic.util.DefaultJoranConfigurator",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"ch.qos.logback.core.ConsoleAppender",
+  "queryAllPublicMethods":true,
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"ch.qos.logback.core.OutputStreamAppender",
+  "methods":[{"name":"setEncoder","parameterTypes":["ch.qos.logback.core.encoder.Encoder"] }]
+},
+{
+  "name":"ch.qos.logback.core.encoder.Encoder",
+  "methods":[{"name":"valueOf","parameterTypes":["java.lang.String"] }]
+},
+{
+  "name":"ch.qos.logback.core.encoder.LayoutWrappingEncoder",
+  "methods":[{"name":"setParent","parameterTypes":["ch.qos.logback.core.spi.ContextAware"] }]
+},
+{
+  "name":"ch.qos.logback.core.pattern.PatternLayoutEncoderBase",
+  "methods":[{"name":"setPattern","parameterTypes":["java.lang.String"] }]
+},
+{
+  "name":"ch.qos.logback.core.spi.ContextAware",
+  "methods":[{"name":"valueOf","parameterTypes":["java.lang.String"] }]
+},
+{
+  "name":"cheshire.core__init"
+},
+{
+  "name":"clojure.asm.ClassVisitor"
+},
+{
+  "name":"clojure.asm.ClassWriter"
+},
+{
+  "name":"clojure.asm.Opcodes"
+},
+{
+  "name":"clojure.asm.Type"
+},
+{
+  "name":"clojure.asm.commons.GeneratorAdapter"
+},
+{
+  "name":"clojure.asm.commons.Method"
+},
+{
+  "name":"clojure.core.ArrayChunk"
+},
+{
+  "name":"clojure.core.ArrayManager"
+},
+{
+  "name":"clojure.core.Eduction"
+},
+{
+  "name":"clojure.core.IVecImpl"
+},
+{
+  "name":"clojure.core.Inst"
+},
+{
+  "name":"clojure.core.Vec"
+},
+{
+  "name":"clojure.core.VecNode"
+},
+{
+  "name":"clojure.core.VecSeq"
+},
+{
+  "name":"clojure.core.protocols.CollReduce"
+},
+{
+  "name":"clojure.core.protocols.Datafiable"
+},
+{
+  "name":"clojure.core.protocols.IKVReduce"
+},
+{
+  "name":"clojure.core.protocols.InternalReduce"
+},
+{
+  "name":"clojure.core.protocols.Navigable"
+},
+{
+  "name":"clojure.core.protocols__init"
+},
+{
+  "name":"clojure.core.server__init"
+},
+{
+  "name":"clojure.core.specs.alpha$eval132",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.core.specs.alpha$eval134",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.core.specs.alpha$eval5",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.core.specs.alpha$eval9",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.core.specs.alpha$even_number_of_forms_QMARK_",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.core.specs.alpha$fn__102",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.core.specs.alpha$fn__104",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.core.specs.alpha$fn__107",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.core.specs.alpha$fn__110",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.core.specs.alpha$fn__112",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.core.specs.alpha$fn__115",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.core.specs.alpha$fn__117",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.core.specs.alpha$fn__119",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.core.specs.alpha$fn__14",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.core.specs.alpha$fn__17",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.core.specs.alpha$fn__20",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.core.specs.alpha$fn__23",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.core.specs.alpha$fn__26",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.core.specs.alpha$fn__28",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.core.specs.alpha$fn__31",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.core.specs.alpha$fn__33",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.core.specs.alpha$fn__36",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.core.specs.alpha$fn__39",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.core.specs.alpha$fn__42",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.core.specs.alpha$fn__46",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.core.specs.alpha$fn__49",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.core.specs.alpha$fn__52",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.core.specs.alpha$fn__54",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.core.specs.alpha$fn__56",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.core.specs.alpha$fn__69",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.core.specs.alpha$fn__71",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.core.specs.alpha$fn__83",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.core.specs.alpha$fn__96",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.core.specs.alpha$fn__99",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.core.specs.alpha$quotable",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.core.specs.alpha__init"
+},
+{
+  "name":"clojure.core__init"
+},
+{
+  "name":"clojure.core_deftype__init"
+},
+{
+  "name":"clojure.core_print__init"
+},
+{
+  "name":"clojure.core_proxy__init"
+},
+{
+  "name":"clojure.edn__init"
+},
+{
+  "name":"clojure.genclass__init"
+},
+{
+  "name":"clojure.gvec__init"
+},
+{
+  "name":"clojure.instant__init"
+},
+{
+  "name":"clojure.java.io.Coercions"
+},
+{
+  "name":"clojure.java.io.IOFactory"
+},
+{
+  "name":"clojure.java.io__init"
+},
+{
+  "name":"clojure.lang.AFn",
+  "allDeclaredFields":true,
+  "queryAllDeclaredMethods":true
+},
+{
+  "name":"clojure.lang.AFunction",
+  "allPublicFields":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"clojure.lang.APersistentMap",
+  "allDeclaredFields":true,
+  "allPublicFields":true,
+  "queryAllDeclaredMethods":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"clojure.lang.APersistentMap$KeySeq"
+},
+{
+  "name":"clojure.lang.APersistentMap$ValSeq"
+},
+{
+  "name":"clojure.lang.ASeq"
+},
+{
+  "name":"clojure.lang.Associative",
+  "queryAllDeclaredMethods":true
+},
+{
+  "name":"clojure.lang.BigInt"
+},
+{
+  "name":"clojure.lang.ChunkBuffer"
+},
+{
+  "name":"clojure.lang.Compiler",
+  "allPublicFields":true
+},
+{
+  "name":"clojure.lang.Compiler$CompilerException"
+},
+{
+  "name":"clojure.lang.Counted",
+  "queryAllDeclaredMethods":true
+},
+{
+  "name":"clojure.lang.DynamicClassLoader"
+},
+{
+  "name":"clojure.lang.ExceptionInfo"
+},
+{
+  "name":"clojure.lang.Fn"
+},
+{
+  "name":"clojure.lang.FnInvokers",
+  "methods":[{"name":"invokeO","parameterTypes":["clojure.lang.IFn"] }, {"name":"invokeOO","parameterTypes":["clojure.lang.IFn","java.lang.Object"] }]
+},
+{
+  "name":"clojure.lang.IChunk",
+  "queryAllPublicMethods":true
+},
+{
+  "name":"clojure.lang.IChunkedSeq"
+},
+{
+  "name":"clojure.lang.IDeref"
+},
+{
+  "name":"clojure.lang.IDrop",
+  "queryAllDeclaredMethods":true
+},
+{
+  "name":"clojure.lang.IEditableCollection",
+  "queryAllDeclaredMethods":true
+},
+{
+  "name":"clojure.lang.IExceptionInfo"
+},
+{
+  "name":"clojure.lang.IFn",
+  "queryAllDeclaredMethods":true
+},
+{
+  "name":"clojure.lang.IHashEq",
+  "queryAllDeclaredMethods":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"clojure.lang.IKVReduce",
+  "queryAllDeclaredMethods":true
+},
+{
+  "name":"clojure.lang.IKeywordLookup",
+  "queryAllDeclaredMethods":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"clojure.lang.ILookup",
+  "queryAllDeclaredMethods":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"clojure.lang.ILookupThunk",
+  "queryAllDeclaredMethods":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"clojure.lang.IMapEntry"
+},
+{
+  "name":"clojure.lang.IMapIterable",
+  "queryAllDeclaredMethods":true
+},
+{
+  "name":"clojure.lang.IMeta",
+  "queryAllDeclaredMethods":true
+},
+{
+  "name":"clojure.lang.IObj",
+  "queryAllDeclaredMethods":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"clojure.lang.IPersistentCollection",
+  "queryAllDeclaredMethods":true
+},
+{
+  "name":"clojure.lang.IPersistentList"
+},
+{
+  "name":"clojure.lang.IPersistentMap",
+  "queryAllDeclaredMethods":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"clojure.lang.IPersistentSet"
+},
+{
+  "name":"clojure.lang.IPersistentVector"
+},
+{
+  "name":"clojure.lang.IProxy"
+},
+{
+  "name":"clojure.lang.IRecord",
+  "queryAllDeclaredMethods":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"clojure.lang.IReduceInit"
+},
+{
+  "name":"clojure.lang.ISeq"
+},
+{
+  "name":"clojure.lang.Keyword"
+},
+{
+  "name":"clojure.lang.LazilyPersistentVector"
+},
+{
+  "name":"clojure.lang.LazySeq"
+},
+{
+  "name":"clojure.lang.LineNumberingPushbackReader",
+  "queryAllPublicMethods":true,
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"clojure.lang.LispReader$ReaderException"
+},
+{
+  "name":"clojure.lang.LockingTransaction",
+  "allPublicFields":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"clojure.lang.MapEntry",
+  "allPublicFields":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"clojure.lang.MapEquivalence",
+  "queryAllDeclaredMethods":true
+},
+{
+  "name":"clojure.lang.MethodImplCache",
+  "queryAllPublicMethods":true
+},
+{
+  "name":"clojure.lang.MultiFn",
+  "queryAllPublicMethods":true,
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"clojure.lang.Murmur3"
+},
+{
+  "name":"clojure.lang.Namespace",
+  "allPublicFields":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"clojure.lang.Numbers",
+  "queryAllPublicMethods":true
+},
+{
+  "name":"clojure.lang.PersistentArrayMap",
+  "allDeclaredFields":true,
+  "allPublicFields":true,
+  "queryAllDeclaredMethods":true,
+  "queryAllPublicMethods":true,
+  "queryAllDeclaredConstructors":true,
+  "methods":[{"name":"create","parameterTypes":["java.util.Map"] }]
+},
+{
+  "name":"clojure.lang.PersistentHashMap"
+},
+{
+  "name":"clojure.lang.PersistentHashSet"
+},
+{
+  "name":"clojure.lang.PersistentQueue",
+  "allPublicFields":true
+},
+{
+  "name":"clojure.lang.PersistentVector"
+},
+{
+  "name":"clojure.lang.RT",
+  "allPublicFields":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"clojure.lang.Ratio"
+},
+{
+  "name":"clojure.lang.ReaderConditional"
+},
+{
+  "name":"clojure.lang.RecordIterator",
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"clojure.lang.Reflector"
+},
+{
+  "name":"clojure.lang.SeqIterator"
+},
+{
+  "name":"clojure.lang.Seqable",
+  "queryAllDeclaredMethods":true
+},
+{
+  "name":"clojure.lang.Sequential"
+},
+{
+  "name":"clojure.lang.StringSeq"
+},
+{
+  "name":"clojure.lang.Symbol",
+  "queryAllPublicMethods":true
+},
+{
+  "name":"clojure.lang.TaggedLiteral"
+},
+{
+  "name":"clojure.lang.Util",
+  "allPublicFields":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"clojure.lang.Var",
+  "queryAllPublicMethods":true
+},
+{
+  "name":"clojure.lang.Volatile"
+},
+{
+  "name":"clojure.main__init"
+},
+{
+  "name":"clojure.pprint.PrettyFlush"
+},
+{
+  "name":"clojure.pprint.cl_format__init"
+},
+{
+  "name":"clojure.pprint.column_writer__init"
+},
+{
+  "name":"clojure.pprint.dispatch__init"
+},
+{
+  "name":"clojure.pprint.pprint_base__init"
+},
+{
+  "name":"clojure.pprint.pretty_writer__init"
+},
+{
+  "name":"clojure.pprint.print_table__init"
+},
+{
+  "name":"clojure.pprint.utilities__init"
+},
+{
+  "name":"clojure.pprint__init"
+},
+{
+  "name":"clojure.spec.alpha.Spec"
+},
+{
+  "name":"clojure.spec.alpha.Specize"
+},
+{
+  "name":"clojure.spec.alpha__init"
+},
+{
+  "name":"clojure.spec.gen.alpha__init"
+},
+{
+  "name":"clojure.string__init"
+},
+{
+  "name":"clojure.tools.logging$call_str",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$debug",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$debugf",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$enabled_QMARK_",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$error",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$errorf",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1057",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1068",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1070",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1076",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1078",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1084",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1086",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1089",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1091",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1096",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1098",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1102",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1104",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1114",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1132",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1134",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1137",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1139",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1142",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1144",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1147",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1149",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1152",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1154",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1157",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1159",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1162",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1164",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1167",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1169",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1172",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1174",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1177",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1179",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1182",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1184",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1187",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1189",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1192",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1194",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval1202",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval899",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval901",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$eval905",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$fatal",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$fatalf",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$find_factory",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$info",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$infof",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$log",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$log_STAR_",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$log_stream",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$logf",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$logp",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$spy",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$spyf",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$trace",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$tracef",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$warn",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$warnf",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging$with_logs",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging.impl$cl_factory",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging.impl$class_found_QMARK_",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging.impl$eval1001",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging.impl$eval1003",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging.impl$eval907",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging.impl$eval909",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging.impl$eval913",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging.impl$eval921",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging.impl$eval924",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging.impl$eval926",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging.impl$eval928",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging.impl$eval960",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging.impl$eval962",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging.impl$eval968",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging.impl$eval971",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging.impl$eval973",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging.impl$eval975",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging.impl$find_factory",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging.impl$jul_factory",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging.impl$log4j2_factory",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging.impl$log4j_factory",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging.impl$reify__1005",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging.impl$reify__1007",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging.impl$slf4j_factory",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"clojure.tools.logging.impl.Logger",
+  "queryAllDeclaredMethods":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"clojure.tools.logging.impl.LoggerFactory",
+  "queryAllDeclaredMethods":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"clojure.tools.logging.impl__init"
+},
+{
+  "name":"clojure.tools.logging.proxy$java.io.ByteArrayOutputStream$ff19274a",
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"clojure.tools.logging__init"
+},
+{
+  "name":"clojure.uuid__init"
+},
+{
+  "name":"clojure.walk__init"
+},
+{
+  "name":"coerce-form-params"
+},
+{
+  "name":"coerce-response-body"
+},
+{
+  "name":"cognitect.transit__init"
+},
+{
+  "name":"com.fasterxml.jackson.annotation.JsonInclude$Include",
+  "allPublicFields":true
+},
+{
+  "name":"com.fasterxml.jackson.core.JsonFactory",
+  "queryAllPublicMethods":true
+},
+{
+  "name":"com.fasterxml.jackson.core.JsonGenerator$Feature",
+  "allPublicFields":true
+},
+{
+  "name":"com.fasterxml.jackson.databind.DeserializationFeature",
+  "allPublicFields":true
+},
+{
+  "name":"com.fasterxml.jackson.databind.JsonSerializer"
+},
+{
+  "name":"com.fasterxml.jackson.databind.Module"
+},
+{
+  "name":"com.fasterxml.jackson.databind.ObjectMapper",
+  "queryAllPublicMethods":true,
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"com.fasterxml.jackson.databind.SerializationFeature",
+  "allPublicFields":true
+},
+{
+  "name":"com.fasterxml.jackson.databind.ext.Java7SupportImpl",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"com.fasterxml.jackson.databind.module.SimpleModule",
+  "queryAllPublicMethods":true,
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"com.fasterxml.jackson.datatype.jsr310.JavaTimeModule",
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"com.sun.crypto.provider.AESCipher$General",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"com.sun.crypto.provider.ARCFOURCipher",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"com.sun.crypto.provider.ChaCha20Cipher$ChaCha20Poly1305",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"com.sun.crypto.provider.DESCipher",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"com.sun.crypto.provider.DESedeCipher",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"com.sun.crypto.provider.DHParameters",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"com.sun.crypto.provider.GaloisCounterMode$AESGCM",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"com.sun.crypto.provider.HmacCore$HmacSHA256",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"com.sun.crypto.provider.TlsMasterSecretGenerator",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"com.sun.org.apache.xerces.internal.jaxp.SAXParserFactoryImpl",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"compile__stub.aero.core.Deferred",
+  "allPublicFields":true,
+  "queryAllPublicMethods":true,
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"compile__stub.hato.conversion.DefaultDecoder",
+  "allPublicFields":true,
+  "queryAllPublicMethods":true,
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"decode"
+},
+{
+  "name":"decompress-body"
+},
+{
+  "name":"default-object-mapper"
+},
+{
+  "name":"eval-tagged-literal"
+},
+{
+  "name":"hato.client$Version__GT_kw",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.client$__GT_Authenticator",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.client$__GT_BodyPublisher",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.client$__GT_ProxySelector",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.client$__GT_Redirect",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.client$__GT_SSLContext",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.client$__GT_Version",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.client$build_http_client",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.client$configure_and_execute",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.client$cookie_manager",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.client$eval162",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.client$eval164",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.client$eval168",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.client$eval661",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.client$load_keystore",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.client$reify__680",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.client$request",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.client$request_STAR_",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.client$response_map",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.client$ring_request__GT_HttpRequest",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.client$with_authenticator",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.client$with_cookie_handler",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.client$with_headers",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.client.proxy$java.net.Authenticator$ff19274a",
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"hato.client__init"
+},
+{
+  "name":"hato.conversion$eval233",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.conversion$eval237",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.conversion$eval243",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.conversion$eval246",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.conversion$eval248",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.conversion$eval250",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.conversion$eval265",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.conversion$eval267",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.conversion$eval273",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.conversion$eval279",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.conversion$eval287",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.conversion$eval292",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.conversion$eval297",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.conversion$eval306",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.conversion$fn__269",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.conversion$fn__271",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.conversion.Decoder",
+  "queryAllDeclaredMethods":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"hato.conversion.DefaultDecoder",
+  "allPublicFields":true,
+  "queryAllPublicMethods":true,
+  "queryAllPublicConstructors":true,
+  "methods":[{"name":"<init>","parameterTypes":["java.lang.Object"] }]
+},
+{
+  "name":"hato.conversion__init"
+},
+{
+  "name":"hato.middleware$accept_encoding_request",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$accept_encoding_value",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$accept_request",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$basic_auth_request",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$basic_auth_value",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$coerce_clojure_body",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$coerce_json_body",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$coerce_transit_body",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$coerce_transit_form_params",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$content_type_request",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$content_type_value",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$decompression_request",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$decompression_response",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$detect_charset",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$eval170",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$eval172",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$eval176",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$eval231",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$eval326",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$eval368",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$eval392",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$eval396",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$eval400",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$eval404",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$eval408",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$eval412",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$eval416",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$eval420",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$eval425",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$eval431",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$eval435",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$eval537",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$eval543",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$eval552",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$eval556",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$eval560",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$eval566",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$eval595",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$eval602",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$eval606",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$eval610",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$exceptions_response",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$fn__330",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$fn__332",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$form_params_request",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$generate_query_string",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$generate_query_string_with_encoding",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$gunzip",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$inflate",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$json_decode_stream_strict",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$json_encode",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$method_request",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$multi_param_suffix",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$multipart_request",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$nest_params",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$nest_params_request",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$oauth_request",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$opt",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$output_coercion_response",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$parse_content_type",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$parse_transit",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$parse_url",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$parse_user_info",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$query_params_request",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$request_timing_response",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$transit_encode",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$url_encode",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$url_encode_illegal_characters",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$url_request",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$user_info_request",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$when_pos",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$wrap_accept",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$wrap_accept_encoding",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$wrap_basic_auth",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$wrap_content_type",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$wrap_decompression",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$wrap_exceptions",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$wrap_form_params",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$wrap_method",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$wrap_multipart",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$wrap_nested_params",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$wrap_oauth",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$wrap_output_coercion",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$wrap_query_params",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$wrap_request",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$wrap_request_timing",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$wrap_url",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware$wrap_user_info",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.middleware__init"
+},
+{
+  "name":"hato.multipart$body",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.multipart$boundary",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.multipart$content_disposition",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.multipart$content_transfer_encoding",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.multipart$content_type",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.multipart$eval178",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.multipart$eval180",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.multipart$eval184",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.multipart$fn__203",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.multipart$fn__205",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"hato.multipart__init"
+},
+{
+  "name":"java.io.BufferedInputStream",
+  "queryAllPublicMethods":true,
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"java.io.BufferedOutputStream"
+},
+{
+  "name":"java.io.BufferedReader"
+},
+{
+  "name":"java.io.BufferedWriter"
+},
+{
+  "name":"java.io.ByteArrayInputStream"
+},
+{
+  "name":"java.io.ByteArrayOutputStream",
+  "queryAllDeclaredMethods":true,
+  "queryAllPublicMethods":true,
+  "queryAllDeclaredConstructors":true,
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"java.io.CharArrayReader"
+},
+{
+  "name":"java.io.Closeable"
+},
+{
+  "name":"java.io.DataOutput"
+},
+{
+  "name":"java.io.EOFException"
+},
+{
+  "name":"java.io.File",
+  "queryAllPublicMethods":true
+},
+{
+  "name":"java.io.FileInputStream"
+},
+{
+  "name":"java.io.FileOutputStream"
+},
+{
+  "name":"java.io.FilePermission"
+},
+{
+  "name":"java.io.FileWriter"
+},
+{
+  "name":"java.io.InputStream",
+  "queryAllPublicMethods":true
+},
+{
+  "name":"java.io.InputStreamReader"
+},
+{
+  "name":"java.io.NotSerializableException"
+},
+{
+  "name":"java.io.OutputStream",
+  "queryAllDeclaredMethods":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"java.io.OutputStreamWriter"
+},
+{
+  "name":"java.io.PipedInputStream",
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"java.io.PipedOutputStream",
+  "queryAllPublicMethods":true,
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"java.io.PrintStream",
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"java.io.PrintWriter"
+},
+{
+  "name":"java.io.PushbackReader"
+},
+{
+  "name":"java.io.Reader",
+  "allPublicFields":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"java.io.Serializable",
+  "queryAllDeclaredMethods":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"java.io.StringReader",
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"java.io.Writer",
+  "queryAllPublicMethods":true
+},
+{
+  "name":"java.lang.AssertionError",
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"java.lang.Boolean",
+  "allPublicFields":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"java.lang.Character"
+},
+{
+  "name":"java.lang.Class",
+  "allPublicFields":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"java.lang.Double",
+  "allPublicFields":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"java.lang.Exception",
+  "queryAllPublicMethods":true
+},
+{
+  "name":"java.lang.Float"
+},
+{
+  "name":"java.lang.IllegalArgumentException",
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"java.lang.Integer"
+},
+{
+  "name":"java.lang.Iterable",
+  "queryAllDeclaredMethods":true
+},
+{
+  "name":"java.lang.Long",
+  "allPublicFields":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"java.lang.Number"
+},
+{
+  "name":"java.lang.Object",
+  "queryAllDeclaredMethods":true,
+  "queryAllPublicMethods":true,
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"java.lang.Runnable",
+  "queryAllDeclaredMethods":true
+},
+{
+  "name":"java.lang.Runtime",
+  "allPublicFields":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"java.lang.RuntimeException",
+  "queryAllPublicMethods":true,
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"java.lang.RuntimePermission"
+},
+{
+  "name":"java.lang.StackTraceElement"
+},
+{
+  "name":"java.lang.String",
+  "queryAllPublicMethods":true,
+  "methods":[{"name":"getBytes","parameterTypes":[] }]
+},
+{
+  "name":"java.lang.System",
+  "allPublicFields":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"java.lang.Thread",
+  "queryAllPublicMethods":true,
+  "queryAllPublicConstructors":true,
+  "fields":[{"name":"threadLocalRandomProbe"}]
+},
+{
+  "name":"java.lang.ThreadLocal"
+},
+{
+  "name":"java.lang.Throwable"
+},
+{
+  "name":"java.lang.UnsupportedOperationException",
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"java.lang.annotation.Annotation"
+},
+{
+  "name":"java.lang.annotation.Retention"
+},
+{
+  "name":"java.lang.reflect.Array"
+},
+{
+  "name":"java.lang.reflect.Constructor"
+},
+{
+  "name":"java.lang.reflect.Field"
+},
+{
+  "name":"java.lang.reflect.Method",
+  "queryAllPublicMethods":true,
+  "methods":[{"name":"canAccess","parameterTypes":["java.lang.Object"] }, {"name":"getModifiers","parameterTypes":[] }]
+},
+{
+  "name":"java.lang.reflect.Modifier"
+},
+{
+  "name":"java.math.BigDecimal"
+},
+{
+  "name":"java.math.BigInteger"
+},
+{
+  "name":"java.net.Authenticator",
+  "queryAllDeclaredMethods":true,
+  "queryAllPublicMethods":true,
+  "queryAllDeclaredConstructors":true
+},
+{
+  "name":"java.net.CookieHandler"
+},
+{
+  "name":"java.net.CookieManager",
+  "queryAllPublicMethods":true,
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"java.net.CookiePolicy",
+  "allPublicFields":true
+},
+{
+  "name":"java.net.InetAddress"
+},
+{
+  "name":"java.net.MalformedURLException"
+},
+{
+  "name":"java.net.NetPermission"
+},
+{
+  "name":"java.net.PasswordAuthentication",
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"java.net.ProxySelector",
+  "allPublicFields":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"java.net.ServerSocket"
+},
+{
+  "name":"java.net.Socket"
+},
+{
+  "name":"java.net.SocketException"
+},
+{
+  "name":"java.net.SocketPermission"
+},
+{
+  "name":"java.net.URI",
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"java.net.URL",
+  "queryAllPublicMethods":true,
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"java.net.URLDecoder",
+  "allPublicFields":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"java.net.URLEncoder",
+  "allPublicFields":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"java.net.URLPermission",
+  "methods":[{"name":"<init>","parameterTypes":["java.lang.String","java.lang.String"] }]
+},
+{
+  "name":"java.net.http.HttpClient",
+  "allPublicFields":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"java.net.http.HttpClient$Builder",
+  "allPublicFields":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"java.net.http.HttpClient$Redirect",
+  "allPublicFields":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"java.net.http.HttpClient$Version",
+  "allPublicFields":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"java.net.http.HttpHeaders",
+  "queryAllPublicMethods":true
+},
+{
+  "name":"java.net.http.HttpRequest",
+  "allPublicFields":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"java.net.http.HttpRequest$BodyPublisher"
+},
+{
+  "name":"java.net.http.HttpRequest$BodyPublishers",
+  "allPublicFields":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"java.net.http.HttpRequest$Builder",
+  "queryAllPublicMethods":true
+},
+{
+  "name":"java.net.http.HttpResponse",
+  "queryAllPublicMethods":true
+},
+{
+  "name":"java.net.http.HttpResponse$BodyHandler",
+  "queryAllPublicMethods":true
+},
+{
+  "name":"java.net.http.HttpResponse$BodyHandlers",
+  "allPublicFields":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"java.nio.file.Files",
+  "allPublicFields":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"java.nio.file.attribute.FileAttribute"
+},
+{
+  "name":"java.security.AlgorithmParametersSpi"
+},
+{
+  "name":"java.security.AllPermission"
+},
+{
+  "name":"java.security.KeyStore",
+  "allPublicFields":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"java.security.KeyStoreSpi"
+},
+{
+  "name":"java.security.SecureRandom",
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"java.security.SecureRandomParameters"
+},
+{
+  "name":"java.security.SecurityPermission"
+},
+{
+  "name":"java.security.cert.X509Certificate"
+},
+{
+  "name":"java.security.interfaces.RSAPrivateKey"
+},
+{
+  "name":"java.security.interfaces.RSAPublicKey"
+},
+{
+  "name":"java.sql.Timestamp"
+},
+{
+  "name":"java.time.Duration",
+  "allPublicFields":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"java.time.Instant"
+},
+{
+  "name":"java.util.Base64",
+  "allPublicFields":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"java.util.Base64$Encoder",
+  "queryAllPublicMethods":true
+},
+{
+  "name":"java.util.Calendar"
+},
+{
+  "name":"java.util.Collection"
+},
+{
+  "name":"java.util.Date"
+},
+{
+  "name":"java.util.GregorianCalendar"
+},
+{
+  "name":"java.util.List"
+},
+{
+  "name":"java.util.Map",
+  "queryAllDeclaredMethods":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"java.util.Properties"
+},
+{
+  "name":"java.util.PropertyPermission"
+},
+{
+  "name":"java.util.RandomAccess"
+},
+{
+  "name":"java.util.Set"
+},
+{
+  "name":"java.util.TimeZone"
+},
+{
+  "name":"java.util.UUID"
+},
+{
+  "name":"java.util.concurrent.ArrayBlockingQueue"
+},
+{
+  "name":"java.util.concurrent.BlockingQueue"
+},
+{
+  "name":"java.util.concurrent.Callable",
+  "queryAllDeclaredMethods":true
+},
+{
+  "name":"java.util.concurrent.CompletableFuture",
+  "queryAllPublicMethods":true,
+  "methods":[{"name":"exceptionally","parameterTypes":["java.util.function.Function"] }, {"name":"thenApply","parameterTypes":["java.util.function.Function"] }]
+},
+{
+  "name":"java.util.concurrent.ForkJoinTask",
+  "fields":[{"name":"aux"}, {"name":"status"}]
+},
+{
+  "name":"java.util.concurrent.LinkedBlockingQueue"
+},
+{
+  "name":"java.util.concurrent.atomic.AtomicBoolean",
+  "fields":[{"name":"value"}]
+},
+{
+  "name":"java.util.concurrent.atomic.AtomicReference",
+  "fields":[{"name":"value"}]
+},
+{
+  "name":"java.util.concurrent.atomic.Striped64",
+  "fields":[{"name":"base"}, {"name":"cellsBusy"}]
+},
+{
+  "name":"java.util.concurrent.locks.ReentrantLock"
+},
+{
+  "name":"java.util.function.Function",
+  "queryAllDeclaredMethods":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"java.util.function.Supplier",
+  "queryAllDeclaredMethods":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"java.util.regex.Matcher"
+},
+{
+  "name":"java.util.regex.Pattern"
+},
+{
+  "name":"java.util.zip.GZIPInputStream",
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"java.util.zip.Inflater",
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"java.util.zip.InflaterInputStream",
+  "queryAllPublicMethods":true,
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"java.util.zip.ZipException"
+},
+{
+  "name":"javax.net.ssl.KeyManagerFactory",
+  "allPublicFields":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"javax.net.ssl.SSLContext",
+  "allPublicFields":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"javax.net.ssl.TrustManager"
+},
+{
+  "name":"javax.net.ssl.TrustManagerFactory",
+  "allPublicFields":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"javax.net.ssl.X509TrustManager",
+  "queryAllDeclaredMethods":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"javax.security.auth.x500.X500Principal",
+  "fields":[{"name":"thisX500Name"}],
+  "methods":[{"name":"<init>","parameterTypes":["sun.security.x509.X500Name"] }]
+},
+{
+  "name":"javax.smartcardio.CardPermission"
+},
+{
+  "name":"jdk.internal.misc.Unsafe"
+},
+{
+  "name":"jsonista.core$clojure_module",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"jsonista.core$eval752",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"jsonista.core$eval754",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"jsonista.core$eval758",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"jsonista.core$eval793",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"jsonista.core$eval796",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"jsonista.core$eval798",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"jsonista.core$eval800",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"jsonista.core$eval815",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"jsonista.core$eval817",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"jsonista.core$eval819",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"jsonista.core$eval823",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"jsonista.core$eval827",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"jsonista.core$eval831",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"jsonista.core$eval835",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"jsonista.core$eval839",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"jsonista.core$eval843",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"jsonista.core$eval849",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"jsonista.core$eval852",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"jsonista.core$eval854",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"jsonista.core$eval856",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"jsonista.core$eval873",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"jsonista.core$eval875",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"jsonista.core$eval877",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"jsonista.core$eval881",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"jsonista.core$eval885",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"jsonista.core$eval889",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"jsonista.core$java_collection_module",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"jsonista.core$object_mapper",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"jsonista.core$read_value",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"jsonista.core$write_value",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"jsonista.core$write_value_as_bytes",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"jsonista.core$write_value_as_string",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"jsonista.core.ReadValue",
+  "queryAllPublicMethods":true
+},
+{
+  "name":"jsonista.core.WriteValue",
+  "queryAllPublicMethods":true
+},
+{
+  "name":"jsonista.core__init"
+},
+{
+  "name":"jsonista.jackson.ArrayListDeserializer",
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"jsonista.jackson.DateSerializer",
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"jsonista.jackson.FunctionalKeyDeserializer",
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"jsonista.jackson.FunctionalKeywordSerializer",
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"jsonista.jackson.FunctionalSerializer",
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"jsonista.jackson.HashMapDeserializer",
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"jsonista.jackson.KeywordKeyDeserializer",
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"jsonista.jackson.KeywordSerializer",
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"jsonista.jackson.PersistentHashMapDeserializer",
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"jsonista.jackson.PersistentVectorDeserializer",
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"jsonista.jackson.RatioSerializer",
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"jsonista.jackson.SymbolSerializer",
+  "queryAllPublicConstructors":true
+},
+{
+  "name":"retail.mcp_server.core$_main",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.core$eval138",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.core$eval140",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.core$eval144",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.core$eval1646",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.core$handle_call_tool",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.core$handle_get_prompt",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.core$handle_initialize",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.core$handle_list_prompts",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.core$handle_list_resources",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.core$handle_list_tools",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.core$handle_read_resource",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.core$handle_request",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.core$load_config",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.core$send_response",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.core$start_stdio_server",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.core__init"
+},
+{
+  "name":"retail.mcp_server.retail_client$create_collection",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.retail_client$create_order",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.retail_client$delete_collection",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.retail_client$eval1218",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.retail_client$eval154",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.retail_client$eval1548",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.retail_client$eval156",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.retail_client$eval160",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.retail_client$eval750",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.retail_client$eval897",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.retail_client$fn__1553",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.retail_client$generate_api_key",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.retail_client$get_collection",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.retail_client$get_order",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.retail_client$handle_response",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.retail_client$list_collection_products",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.retail_client$list_collections",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.retail_client$list_orders",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.retail_client$load_config",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.retail_client$make_api_request",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.retail_client$make_request_headers",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.retail_client$update_collection",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.retail_client$update_inventory",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.retail_client$validate_params",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.retail_client__init"
+},
+{
+  "name":"retail.mcp_server.tools$admin_generate_api_key_tool",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.tools$all_tools",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.tools$collections_get_by_id_tool",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.tools$collections_get_tool",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.tools$collections_products_tool",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.tools$eval146",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.tools$eval148",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.tools$eval152",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.tools$eval1602",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.tools$inventory_update_tool",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.tools$orders_create_tool",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.tools$orders_get_tool",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.tools$orders_list_tool",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.tools$tool_by_name",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"retail.mcp_server.tools__init"
+},
+{
+  "name":"org.slf4j.ILoggerFactory",
+  "queryAllPublicMethods":true
+},
+{
+  "name":"org.slf4j.Logger",
+  "queryAllPublicMethods":true
+},
+{
+  "name":"org.slf4j.LoggerFactory",
+  "allPublicFields":true,
+  "queryAllPublicMethods":true
+},
+{
+  "name":"reader"
+},
+{
+  "name":"sun.security.pkcs12.PKCS12KeyStore",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"sun.security.pkcs12.PKCS12KeyStore$DualFormatPKCS12",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"sun.security.provider.DSA$SHA224withDSA",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"sun.security.provider.DSA$SHA256withDSA",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"sun.security.provider.JavaKeyStore$DualFormatJKS",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"sun.security.provider.JavaKeyStore$JKS",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"sun.security.provider.NativePRNG",
+  "methods":[{"name":"<init>","parameterTypes":[] }, {"name":"<init>","parameterTypes":["java.security.SecureRandomParameters"] }]
+},
+{
+  "name":"sun.security.provider.SHA",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"sun.security.provider.SHA2$SHA224",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"sun.security.provider.SHA2$SHA256",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"sun.security.provider.SHA5$SHA384",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"sun.security.provider.SHA5$SHA512",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"sun.security.provider.X509Factory",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"sun.security.provider.certpath.PKIXCertPathValidator",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"sun.security.rsa.PSSParameters",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"sun.security.rsa.RSAKeyFactory$Legacy",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"sun.security.rsa.RSAPSSSignature",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"sun.security.rsa.RSASignature$SHA224withRSA",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"sun.security.rsa.RSASignature$SHA256withRSA",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"sun.security.ssl.KeyManagerFactoryImpl$SunX509",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"sun.security.ssl.SSLContextImpl$DefaultSSLContext",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"sun.security.ssl.TrustManagerFactoryImpl$PKIXFactory",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"sun.security.util.ObjectIdentifier"
+},
+{
+  "name":"sun.security.x509.AuthorityInfoAccessExtension",
+  "methods":[{"name":"<init>","parameterTypes":["java.lang.Boolean","java.lang.Object"] }]
+},
+{
+  "name":"sun.security.x509.AuthorityKeyIdentifierExtension",
+  "methods":[{"name":"<init>","parameterTypes":["java.lang.Boolean","java.lang.Object"] }]
+},
+{
+  "name":"sun.security.x509.BasicConstraintsExtension",
+  "methods":[{"name":"<init>","parameterTypes":["java.lang.Boolean","java.lang.Object"] }]
+},
+{
+  "name":"sun.security.x509.CRLDistributionPointsExtension",
+  "methods":[{"name":"<init>","parameterTypes":["java.lang.Boolean","java.lang.Object"] }]
+},
+{
+  "name":"sun.security.x509.CertificateExtensions"
+},
+{
+  "name":"sun.security.x509.CertificatePoliciesExtension",
+  "methods":[{"name":"<init>","parameterTypes":["java.lang.Boolean","java.lang.Object"] }]
+},
+{
+  "name":"sun.security.x509.ExtendedKeyUsageExtension",
+  "methods":[{"name":"<init>","parameterTypes":["java.lang.Boolean","java.lang.Object"] }]
+},
+{
+  "name":"sun.security.x509.IssuerAlternativeNameExtension",
+  "methods":[{"name":"<init>","parameterTypes":["java.lang.Boolean","java.lang.Object"] }]
+},
+{
+  "name":"sun.security.x509.KeyUsageExtension",
+  "methods":[{"name":"<init>","parameterTypes":["java.lang.Boolean","java.lang.Object"] }]
+},
+{
+  "name":"sun.security.x509.NetscapeCertTypeExtension",
+  "methods":[{"name":"<init>","parameterTypes":["java.lang.Boolean","java.lang.Object"] }]
+},
+{
+  "name":"sun.security.x509.PrivateKeyUsageExtension",
+  "methods":[{"name":"<init>","parameterTypes":["java.lang.Boolean","java.lang.Object"] }]
+},
+{
+  "name":"sun.security.x509.SubjectAlternativeNameExtension",
+  "methods":[{"name":"<init>","parameterTypes":["java.lang.Boolean","java.lang.Object"] }]
+},
+{
+  "name":"sun.security.x509.SubjectKeyIdentifierExtension",
+  "methods":[{"name":"<init>","parameterTypes":["java.lang.Boolean","java.lang.Object"] }]
+},
+{
+  "name":"user$eval1",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"user$eval136",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"user$eval1703",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"user$eval1705",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"user$eval1707",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"user$eval1709",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"user$eval1711",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"user$eval1713",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"user$eval1715",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"user$eval1717",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+},
+{
+  "name":"user$eval3",
+  "methods":[{"name":"<init>","parameterTypes":[] }]
+}
+]

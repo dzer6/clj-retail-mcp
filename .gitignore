@@ -1,0 +1,49 @@
+# Clojure
+target/
+.cpcache/
+.nrepl-port
+.nrepl-history
+.rebel_readline_history
+.clj-kondo/
+.lsp/
+*.class
+*.jar
+!project.clj
+
+# Build artifacts
+*.log
+*.swp
+*~
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+bin/
+
+# MacOS
+.DS_Store
+
+# Environment
+.env
+.env.local
+
+# Native image build
+*.o
+*.so
+*.dylib
+graal_dumps/
+
+# Test output
+.cloverage/
+coverage/
+
+LINKEDIN_ARTICLE.md
+
+# Temporary files
+tmp/
+temp/
+

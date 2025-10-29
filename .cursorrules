@@ -1,0 +1,65 @@
+# Kingpin MCP Server Cursor Rules
+
+## Clojure Development Guidelines
+
+### Linting Rules
+- **ALWAYS** run `clj-kondo --lint src/` after making ANY changes to `.clj` files
+- Fix ALL clj-kondo warnings and errors before considering changes complete
+- Use `_` prefix for unused function parameters (e.g., `_params`, `_args`)
+- Remove unused namespace imports
+- Place docstrings immediately after function name, before parameter vector
+
+### Code Quality Standards
+- Maintain zero warnings in clj-kondo output
+- Use proper Clojure docstring format:
+  ```clojure
+  (defn function-name
+    "Docstring here"
+    [parameters]
+    (function-body))
+  ```
+- Follow kebab-case naming conventions
+- Use descriptive function and variable names
+
+### Native Image Compilation
+- Test native compilation with `clojure -T:build native-image` 
+- Ensure all reflection warnings are resolved
+- Keep GraalVM configuration updated in `resources/META-INF/native-image/`
+
+### MCP Protocol Compliance
+- Always validate MCP JSON-RPC protocol compliance
+- Test tools, resources, and prompts functionality
+- Maintain backward compatibility with MCP 2024-11-05 spec
+
+### API Integration
+- Test Kingpin API connectivity with real API keys
+- Handle all HTTP error codes properly (401, 429, 404, 500)
+- Use proper error response structures for MCP protocol
+
+### Dependencies
+- Keep dependencies up to date, especially:
+  - Eclipse Jetty (currently using 12.1.1)
+  - Clojure (currently using 1.12.0)
+  - GraalVM build tools
+- Verify native image compatibility before updating major versions
+
+### File Change Workflow
+1. Make code changes
+2. Run `clj-kondo --lint src/` immediately
+3. Fix ALL warnings/errors
+4. Test with REPL if applicable
+5. Verify native compilation if structural changes made
+6. Update documentation if API changes
+
+### Required Tools
+- clj-kondo (for linting)
+- GraalVM (for native image compilation)
+- Clojure CLI tools
+
+### Testing Protocol
+- Use development REPL for rapid iteration
+- Test with real Kingpin API in dev/test environment
+- Verify MCP protocol compliance with sample requests
+- Test native binary functionality end-to-end
+
+This ensures consistent code quality and reliable native image compilation.
